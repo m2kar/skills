@@ -15,7 +15,4 @@ npx skills@latest install m2kar/skills
 | 名称 | 描述 |
 |------|------|
 | log | 记录会话日志到 AGENTS_LOG.md |
-
-## Skills 列表
-
-- **log**: 当用户运行 `/log` 时，记录当前会话的原始用户需求和项目变更摘要到 `AGENTS_LOG.md`
+| ling-paper-craft | Ling 老师审论文 |
