@@ -16,3 +16,4 @@ npx skills@latest install m2kar/skills
 |------|------|
 | log | 记录会话日志到 AGENTS_LOG.md |
 | ling-paper-craft | Ling 老师审论文 |
+| vuln-repro-report | 任意漏洞的复现、asciinema 录制与报告整理 |

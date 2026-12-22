@@ -4,6 +4,11 @@
       "name": "log",
       "description": "记录会话日志到 AGENTS_LOG.md",
       "path": "skills/log/SKILL.md"
+    },
+    {
+      "name": "vuln-repro-report",
+      "description": "任意漏洞的复现、asciinema 录制与报告整理",
+      "path": "vuln-repro-report/SKILL.md"
     }
   ]
 }
