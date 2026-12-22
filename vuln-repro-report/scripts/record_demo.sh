@@ -22,9 +22,13 @@ tmux send-keys -t "$SESSION" "asciinema rec -i 2 --overwrite '$CAST'" Enter
 sleep 2
 
 type_line() {
-    local text=$1 i
+    local text=$1 i ch
     for ((i = 0; i < ${#text}; i++)); do
-        tmux send-keys -t "$SESSION" -l -- "${text:i:1}"
+        ch=${text:i:1}
+        case "$ch" in
+            ';') tmux send-keys -t "$SESSION" -l -- '\;' ;;
+            *)   tmux send-keys -t "$SESSION" -l -- "$ch" ;;
+        esac
         sleep "$(printf '0.%02d' $((RANDOM % 9 + 3)))"
     done
     tmux send-keys -t "$SESSION" Enter
